@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.csv
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# dev files: local-only nested repo, never pushed
+dev/
+/CLAUDE.md
+.claude/
+
+# secrets
+.env
+*.env
+
+# build outputs and IDE files
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
